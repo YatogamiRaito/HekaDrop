@@ -163,7 +163,7 @@ jobs:
       # `taiki-e/install-action` cargo-binstall'a göre çok hızlı (pre-built);
       # her tool için ayrı `cargo install` yerine paralel binary fetch.
       - name: Install lint tools
-        uses: taiki-e/install-action@v2
+        uses: taiki-e/install-action@v2.85.5
         with:
           tool: cargo-machete,cargo-hack,typos-cli
 
